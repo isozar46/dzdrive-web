@@ -1,0 +1,190 @@
+{
+  "landing": {
+    "nav": {
+      "free_trial": "Free Trial",
+      "login": "Login",
+      "faq": "FAQ",
+      "testimonials": "Testimonials",
+      "pricing": "Pricing",
+      "features": "Features"
+    },
+    "section_one": {
+      "title": "Driving School Management Has Never Been This Easy!",
+      "subtitle": "Turn managing your school into a seamless and efficient experience.",
+      "description": "Try our software today and enjoy complete management of candidates, exams, sessions, income, expenses, and more! All in one place to save you time and increase productivity.",
+      "free_trial": "Start Your Free Trial",
+      "video_demo": "Program Demo Video"
+    },
+
+    "section_two": {
+      "title": "DZDRIVE is Algeria’s Best Digital Solution for Driving School Management.",
+      "subtitle": "Seamless and Effortless Management!"
+    },
+
+    "cards": {
+      "card1": {
+        "title": "Resource Management",
+        "description": "Track the status of your training vehicles, assign instructors to sessions, and ensure you have the right resources at the right time."
+      },
+      "card2": {
+        "title": "Exam & Session Scheduling",
+        "description": "Easily schedule exams and sessions, assign instructors and vehicles, and send automatic reminders to candidates."
+      },
+      "card3": {
+        "title": "Candidate Management",
+        "description": "Easily add and update candidate information, track their progress, and efficiently manage their files. Candidates can track their progress, view schedules, and receive important updates directly."
+      },
+      "card4": {
+        "title": "Seamless Management from Anywhere",
+        "description": "Access and manage your school's data securely from anywhere, on any device, at any time. No need to worry about storage or backups—we handle everything."
+      },
+      "card5": {
+        "title": "Useful Reports & Statistics",
+        "description": "Gain valuable insights into your school's performance with detailed reports and comprehensive statistics."
+      },
+      "card6": {
+        "title": "Income & Expense Management",
+        "description": "Record all revenue and expenses related to your school, track cash flow, and generate accurate financial reports."
+      }
+    },
+
+    "pricing": {
+      "button": "Choose This Plan",
+      "title": "Don't Fall Behind in Algeria’s Digital Transformation! Move Towards Smart School Management Today!",
+      "subtitle": "Choose the plan that meets your administrative needs and delivers maximum value.",
+      "plans": {
+        "free_trial": {
+          "title": "Free Trial",
+          "description_1": "The perfect offer to test the software",
+          "price": "0.00 DZD",
+          "duration": "For one month",
+          "description_2": "Features included in the free trial:",
+          "options": {
+            "manage_schools": "Create and manage a school (1 school)",
+            "manage_candidates": "Manage candidates and their application files",
+            "schedule_exams": "Schedule exams and sessions",
+            "manage_vehicles": "Manage vehicles and instructors",
+            "manage_finances": "Manage income and expenses",
+            "manage_users": "Manage users and permissions",
+            "candidate_accounts": "Candidate accounts"
+          }
+        },
+        "basic": {
+          "name": "Basic",
+          "price": "39,000 DZD",
+          "description": "The most chosen offer in Algeria.",
+          "description2": "Features included in the basic offer:",
+          "duration": "Annual",
+          "options": {
+            "manage_schools": "Create and manage schools (3 schools)",
+            "manage_candidates": "Manage candidates and their application files",
+            "schedule_exams": "Schedule exams and sessions",
+            "manage_vehicles": "Manage vehicles and instructors",
+            "manage_finances": "Manage income and expenses",
+            "manage_users": "Manage users and permissions (5 accounts)",
+            "candidate_accounts": "Candidate accounts"
+          }
+        },
+        "professional": {
+          "name": "Professional",
+          "price": "59,000 dz",
+          "description": "The complete solution for driving schools.",
+          "description2": "Features included in the professional offer:",
+          "duration": "Annual",
+          "options": {
+            "manage_schools": "Create and manage schools (6 schools)",
+            "manage_candidates": "Manage candidates and their application files",
+            "schedule_exams": "Schedule exams and sessions",
+            "manage_vehicles": "Manage vehicles and instructors",
+            "manage_finances": "Manage income and expenses",
+            "manage_users": "Manage users and permissions (10 accounts)",
+            "candidate_accounts": "Candidate accounts"
+          }
+        }
+      }
+    },
+
+    "testimonials": {
+      "title": "Not convinced yet? Trust our customers' experience!",
+      "reviews": [
+        {
+          "name": "Abbas Aouifa",
+          "role": "Driving School Owner - Algeria",
+
+          "review": "I recommend this program to any driving school owner looking for an easy and effective management solution. Transitioning to this software was seamless, and their support team is always available to help with any issues."
+        },
+        {
+          "name": "Ben Ali Mokbik",
+          "role": "Driving School Owner - Constantine",
+
+          "review": "Managing candidates and appointments used to be a nightmare! Since using this software, I can track everything in one place, which saves me a lot of time and effort."
+        },
+        {
+          "name": "Salim Lahcen",
+          "role": "Driving School Owner - Blida",
+
+          "review": "This software has made my job so much easier. I no longer have to deal with endless paperwork, and I can manage my school's finances more efficiently."
+        }
+      ]
+    },
+    "free_trial": {
+      "title": "What are you waiting for? Don't miss this opportunity!",
+      "description": "We offer you a free one-month trial to experience everything our software has to offer. You have nothing to lose!",
+      "button": "Click here to start your free trial now!"
+    },
+
+    "faq_section": {
+      "title": "Frequently Asked Questions",
+      "questions": [
+        {
+          "question": "Can I try the program before subscribing?",
+          "answer": "Yes, you can try the program for free for a full month! You will have access to all the essential features and can evaluate how our program can improve your school's management. Before the trial period ends, we will send you a notification to remind you about upgrading if you wish to continue."
+        },
+        {
+          "question": "What happens to my data after the trial period ends?",
+          "answer": "If you do not upgrade after the trial period, we will suspend your account. Your data will remain safe for one month. If you upgrade during this period, you will regain access to your data."
+        },
+        {
+          "question": "What payment methods do you accept?",
+          "answer": "We offer a variety of payment methods to provide maximum convenience for our customers in Algeria. You can pay using the Gold Card, CIB Card, or via postal transfer CCP."
+        },
+        {
+          "question": "Can I cancel my subscription at any time?",
+          "answer": "Yes, you can cancel your subscription at any time. However, refunds for already paid amounts will not be issued."
+        },
+        {
+          "question": "Are my data and information stored securely?",
+          "answer": "Yes, we take the security of your data very seriously. We use the latest technologies to protect your data from unauthorized access and comply with all Algerian data protection laws. You can read more in our Privacy Policy and Terms of Use."
+        },
+        {
+          "question": "Is there a limit to the number of candidates I can manage?",
+          "answer": "No, you can manage an unlimited number of candidates, exams, scholarships, revenue, and expenses, regardless of the plan you subscribe to. The only limitations apply to schools you can add and the number of available user accounts, which vary depending on the plan."
+        },
+        {
+          "question": "Can I access the program from my mobile device?",
+          "answer": "Yes, you can access our program from any device connected to the Internet, including smartphones and tablets."
+        },
+        {
+          "question": "Do you provide training on how to use the program?",
+          "answer": "Yes, we offer a variety of resources to help you get started, including user guides, educational videos, and online webinars."
+        },
+        {
+          "question": "What if I need help with something not covered in the FAQs?",
+          "answer": "If you cannot find an answer to your question in the FAQs, please contact our technical support team via email at support@dzdrive.com, and they will be happy to assist you."
+        }
+      ]
+    },
+    "footer": {
+      "about": "DZDRIVE is a comprehensive management system for driving schools. It helps you manage candidates, schedule exams and sessions, track income and expenses, and provide an easy-to-use interface, saving you time and effort.",
+      "resources": "Resources",
+      "about_us": "About Us",
+      "faq": "FAQ",
+      "user_guide": "User Guide",
+      "contact_us": "Contact Us",
+      "legal_links": "Legal Links",
+      "privacy_policy": "Privacy Policy",
+      "terms_of_use": "Terms of Use",
+      "copyright": "All rights reserved © 2025 DZDRIVE"
+    }
+  }
+}

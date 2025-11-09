@@ -1,0 +1,192 @@
+{
+  "landing": {
+    "nav": {
+      "free_trial": "Essai gratuit",
+      "login": "Connexion",
+      "faq": "FAQ",
+      "testimonials": "Témoignages",
+      "pricing": "Tarification",
+      "features": "Fonctionnalités"
+    },
+    "section_one": {
+      "title": "La gestion des auto-écoles n'a jamais été aussi facile!",
+      "subtitle": "Transformez la gestion de votre école en une expérience fluide et efficace.",
+      "description": "Essayez notre logiciel dès aujourd'hui et profitez d'une gestion complète des candidats, examens, séances, revenus, dépenses et plus encore! Tout en un seul endroit pour vous faire gagner du temps et augmenter votre productivité.",
+      "free_trial": "Commencez votre essai gratuit",
+      "video_demo": "Vidéo de démonstration du programme"
+    },
+    "section_two": {
+      "title": "DZDRIVE est la meilleure solution numérique en Algérie pour la gestion des auto-écoles.",
+      "subtitle": "Une gestion fluide et sans effort!"
+    },
+
+    "cards": {
+      "card1": {
+        "title": "Gestion des ressources",
+        "description": "Suivez l'état de vos véhicules de formation, assignez des instructeurs aux sessions et assurez-vous d'avoir les bonnes ressources au bon moment."
+      },
+      "card2": {
+        "title": "Planification des examens et des sessions",
+        "description": "Planifiez facilement les examens et les sessions, assignez les instructeurs et les véhicules, et envoyez des rappels automatiques aux candidats."
+      },
+      "card3": {
+        "title": "Gestion des candidats",
+        "description": "Ajoutez et mettez à jour facilement les informations des candidats, suivez leur progression et gérez leurs dossiers efficacement. Les candidats peuvent suivre leur progression, consulter leurs horaires et recevoir des mises à jour importantes directement."
+      },
+      "card4": {
+        "title": "Gestion fluide de n'importe où",
+        "description": "Accédez et gérez les données de votre école en toute sécurité, de n'importe où et sur n'importe quel appareil. Plus besoin de vous soucier du stockage ou des sauvegardes, nous nous occupons de tout."
+      },
+      "card5": {
+        "title": "Rapports et statistiques utiles",
+        "description": "Obtenez des informations précieuses sur les performances de votre école grâce à des rapports détaillés et des statistiques complètes."
+      },
+      "card6": {
+        "title": "Gestion des revenus et des dépenses",
+        "description": "Enregistrez tous les revenus et dépenses liés à votre école, suivez le flux de trésorerie et générez des rapports financiers précis."
+      }
+    },
+
+    "pricing": {
+      "button": "Choisir cette offre",
+      "title": "Ne manquez pas le train de la numérisation en Algérie! Passez à une gestion intelligente de votre école dès aujourd'hui!",
+      "subtitle": "Choisissez le plan qui répond à vos besoins administratifs et vous offre une valeur maximale.",
+      "plans": {
+        "free_trial": {
+          "title": "Essai gratuit",
+          "description_1": "L'offre idéale pour tester le programme",
+          "price": "0.00 DZD",
+          "duration": "Pendant un mois",
+          "description_2": "Les fonctionnalités incluses dans l'essai gratuit :",
+          "options": {
+            "manage_schools": "Créer et gérer une école (1 école)",
+            "manage_candidates": "Gérer les candidats et leurs dossiers de candidature",
+            "schedule_exams": "Planifier les examens et les sessions",
+            "manage_vehicles": "Gérer les véhicules et les instructeurs",
+            "manage_finances": "Gérer les revenus et les dépenses",
+            "manage_users": "Gérer les utilisateurs et les autorisations",
+            "candidate_accounts": "Comptes des candidats"
+          }
+        },
+        "basic": {
+          "name": "Basique",
+          "price": "39,000 DZD",
+          "description": "L'offre la plus choisie en Algérie.",
+          "description2": "Les fonctionnalités incluses dans l'offre basique :",
+          "duration": "Annuel",
+          "options": {
+            "manage_schools": "Créer et gérer des écoles (3 écoles)",
+            "manage_candidates": "Gérer les candidats et leurs dossiers de candidature",
+            "schedule_exams": "Planifier les examens et les sessions",
+            "manage_vehicles": "Gérer les véhicules et les instructeurs",
+            "manage_finances": "Gérer les revenus et les dépenses",
+            "manage_users": "Gérer les utilisateurs et les autorisations (5 comptes)",
+            "candidate_accounts": "Comptes des candidats"
+          }
+        },
+        "professional": {
+          "name": "Professionnel",
+          "price": "59,000",
+          "description": "La solution complète pour les écoles de conduite.",
+          "description2": "Les fonctionnalités incluses dans l'offre professionnelle :",
+          "duration": "Annuel",
+          "options": {
+            "manage_schools": "Créer et gérer des écoles (6 écoles)",
+            "manage_candidates": "Gérer les candidats et leurs dossiers de candidature",
+            "schedule_exams": "Planifier les examens et les sessions",
+            "manage_vehicles": "Gérer les véhicules et les instructeurs",
+            "manage_finances": "Gérer les revenus et les dépenses",
+            "manage_users": "Gérer les utilisateurs et les autorisations (10 comptes)",
+            "candidate_accounts": "Comptes des candidats"
+          }
+        }
+      }
+    },
+
+    "testimonials": {
+      "title": "Pas encore convaincu ? Faites confiance à l'expérience de nos clients !",
+      "reviews": [
+        {
+          "name": "Abbas Aouifa",
+          "role": "Propriétaire d'une auto-école - Algérie",
+
+          "review": "Je recommande ce programme à tout propriétaire d'auto-école à la recherche d'une solution de gestion simple et efficace. La transition vers ce logiciel a été fluide, et leur équipe de support est toujours disponible pour aider."
+        },
+        {
+          "name": "Ben Ali Mokbik",
+          "role": "Propriétaire d'une auto-école - Constantine",
+
+          "review": "Gérer les candidats et les rendez-vous était un cauchemar ! Depuis que j'utilise ce logiciel, je peux tout suivre en un seul endroit, ce qui me fait gagner beaucoup de temps et d'efforts."
+        },
+        {
+          "name": "Salim Lahcen",
+          "role": "Propriétaire d'une auto-école - Blida",
+
+          "review": "Ce logiciel a énormément facilité mon travail. Fini les papiers interminables, et je peux gérer les finances de mon école plus efficacement."
+        }
+      ]
+    },
+    "free_trial": {
+      "title": "Qu'attendez-vous ? Ne manquez pas cette opportunité !",
+      "description": "Nous vous offrons un essai gratuit d'un mois pour découvrir tout ce que notre logiciel peut vous offrir. Vous n'avez rien à perdre !",
+      "button": "Cliquez ici pour commencer votre essai gratuit maintenant !"
+    },
+
+    "faq_section": {
+      "title": "Questions Fréquemment Posées",
+      "questions": [
+        {
+          "question": "Puis-je essayer le programme avant de m'abonner ?",
+          "answer": "Oui, vous pouvez essayer le programme gratuitement pendant un mois entier ! Vous aurez accès à toutes les fonctionnalités essentielles et pourrez évaluer comment notre programme peut améliorer la gestion de votre école. Avant la fin de la période d’essai, nous vous enverrons une notification pour vous rappeler la mise à niveau si vous souhaitez continuer."
+        },
+        {
+          "question": "Que se passe-t-il avec mes données après la fin de la période d’essai ?",
+          "answer": "Si vous ne passez pas à la version supérieure après la période d’essai, nous suspendrons votre compte. Vos données resteront sécurisées pendant un mois. Si vous effectuez la mise à niveau pendant cette période, vous retrouverez l'accès à vos données."
+        },
+        {
+          "question": "Quels sont les modes de paiement acceptés ?",
+          "answer": "Nous proposons une variété de modes de paiement pour offrir un maximum de confort à nos clients en Algérie. Vous pouvez payer avec la Carte Gold, la Carte CIB ou via le virement postal CCP."
+        },
+        {
+          "question": "Puis-je annuler mon abonnement à tout moment ?",
+          "answer": "Oui, vous pouvez annuler votre abonnement à tout moment. Cependant, aucun remboursement ne sera effectué pour les montants déjà payés."
+        },
+
+        {
+          "question": "Mes données et mes informations sont-elles stockées en toute sécurité ?",
+          "answer": "Oui, nous prenons la sécurité de vos données très au sérieux. Nous utilisons les dernières technologies pour protéger vos données contre tout accès non autorisé et nous nous conformons à toutes les lois algériennes sur la protection des données. Vous pouvez en savoir plus dans notre Politique de Confidentialité et nos Conditions d'Utilisation."
+        },
+        {
+          "question": "Y a-t-il une limite au nombre de candidats que je peux gérer ?",
+          "answer": "Non, vous pouvez gérer un nombre illimité de candidats, d’examens, de bourses, de revenus et de dépenses, quelle que soit la formule à laquelle vous souscrivez. Les seules restrictions concernent le nombre d’écoles que vous pouvez ajouter et le nombre de comptes utilisateurs disponibles, qui varient en fonction du plan."
+        },
+        {
+          "question": "Puis-je accéder au programme depuis mon appareil mobile ?",
+          "answer": "Oui, vous pouvez accéder à notre programme depuis n'importe quel appareil connecté à Internet, y compris les smartphones et les tablettes."
+        },
+        {
+          "question": "Proposez-vous une formation sur l'utilisation du programme ?",
+          "answer": "Oui, nous proposons une variété de ressources pour vous aider à démarrer, notamment des guides d’utilisation, des vidéos éducatives et des webinaires en ligne."
+        },
+        {
+          "question": "Que faire si j’ai besoin d’aide pour quelque chose qui n’est pas couvert dans la FAQ ?",
+          "answer": "Si vous ne trouvez pas de réponse à votre question dans la FAQ, veuillez contacter notre équipe de support technique par e-mail à support@dzdrive.com, et ils seront heureux de vous aider."
+        }
+      ]
+    },
+    "footer": {
+      "about": "DZDRIVE est un système de gestion complet pour les auto-écoles. Il vous aide à gérer les candidats, programmer les examens et les séances, suivre les revenus et les dépenses, et offre une interface facile à utiliser, vous faisant gagner du temps et des efforts.",
+      
+      "resources": "Ressources",
+      "about_us": "Qui sommes-nous ?",
+      "faq": "FAQ",
+      "user_guide": "Guide d'utilisation",
+      "contact_us": "Nous contacter",
+      "legal_links": "Liens légaux",
+      "privacy_policy": "Politique de confidentialité",
+      "terms_of_use": "Conditions d'utilisation",
+
+      "copyright": "Tous droits réservés © 2025 DZDRIVE"
+    }
+  }
+}
