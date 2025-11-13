@@ -4,62 +4,68 @@ import Image from "next/image";
 const Footer = () => {
   const t = useTranslations("landing.footer");
   return (
-    <div className="w-full bg-second rounded-lg mt-30 mb-5 flex flex-col px-8 items-center justify-center">
+    <div className="w-full bg-second rounded-lg mt-8 mb-5 flex flex-col px-4 md:px-8 items-start justify-center">
       {/* top section */}
-      <div className="flex  mb-4">
-        {/* right */}
-        <div className="basis-4/5 flex flex-col justify-center py-2">
+      <div className="flex flex-col md:flex-row w-full mb-4 gap-6 md:gap-4">
+        {/* right (logo + about) */}
+        <div className="w-full md:basis-3/5 flex flex-col items-start md:items-start justify-center py-4 text-start md:text-left">
           <Image src={"/logo.svg"} alt={"logo"} width={200} height={34} />
-          <span className="text-bg-card my-4 max-w-[60%] text-sm ">
+          <span className="text-bg-card my-4 max-w-full md:max-w-[60%] text-sm text-start">
             {t("about")}
           </span>
         </div>
-        {/* middle */}
-        <div className="basis-1/5 flex flex-col   py-4  text-bg-card">
+
+        {/* middle (resources) */}
+        <div className="w-full md:basis-1/5 flex flex-col items-start md:items-start py-4 text-bg-card">
           <span className="text-base font-bold my-2">{t("resources")}</span>
-       
-          <span className="text-xs mt-4">{t("about_us")}</span>
-          <span className="text-xs mt-4">{t("faq")}</span>
-          <span className="text-xs mt-4">{t("user_guide")}</span>
-          <span className="text-xs mt-4">{t("contact_us")}</span>
+          <nav className="flex flex-col items-start md:items-start">
+            <span className="text-xs mt-3 md:mt-4">{t("about_us")}</span>
+            <span className="text-xs mt-3 md:mt-4">{t("faq")}</span>
+            <span className="text-xs mt-3 md:mt-4">{t("user_guide")}</span>
+            <span className="text-xs mt-3 md:mt-4">{t("contact_us")}</span>
+          </nav>
         </div>
-        {/* left */}
-        <div className="basis-1/5 text-bg-card flex flex-col justify-start py-4">
-          <span className="my-2 text-base font-bold">{t('legal_links')} </span>
-          <span className="text-xs mt-4">{t('privacy_policy')} </span>
-          <span className="text-xs mt-4">{t('terms_of_use')} </span>
+
+        {/* left (legal) */}
+        <div className="w-full md:basis-1/5 text-bg-card flex flex-col items-start md:items-start py-4">
+          <span className="my-2 text-base font-bold">{t("legal_links")}</span>
+          <span className="text-xs mt-3 md:mt-4">{t("privacy_policy")}</span>
+          <span className="text-xs mt-3 md:mt-4">{t("terms_of_use")}</span>
         </div>
       </div>
+
       {/* middle line */}
-      <span className="w-full border-[1px] border-bg-card rounded-full"></span>
+      <span className="w-full border-t border-bg-card my-2"></span>
+
       {/* bottom section */}
-      <div className="flex items-center justify-between  w-full py-4">
-        {/* right */}
-        <div className="text-bg-card text-sm">
+      <div className="flex flex-col md:flex-row items-start md:items-center justify-between w-full py-4 gap-4">
+        {/* copyright */}
+        <div className="text-bg-card text-sm text-start md:text-left w-full md:w-auto">
           <span>{t("copyright")}</span>
         </div>
-        {/* left */}
-        <div className="flex items-center justify-center">
+
+        {/* social icons */}
+        <div className="flex items-center justify-start md:justify-center space-x-4 w-full md:w-auto">
           <Image
-            className="mr-4"
+            className="mr-0"
             src={"/Facebook.png"}
-            alt={"logo"}
+            alt={"Facebook"}
             width={24}
             height={24}
             loading="lazy"
           />
           <Image
-            className="mr-4"
+            className="mr-0"
             src={"/Youtube.png"}
-            alt={"logo"}
+            alt={"Youtube"}
             width={24}
             height={24}
             loading="lazy"
           />
           <Image
-            className="mr-4"
+            className="mr-0"
             src={"/Linkedin.png"}
-            alt={"logo"}
+            alt={"LinkedIn"}
             width={24}
             height={24}
             loading="lazy"

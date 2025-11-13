@@ -58,17 +58,18 @@ const Pricing = () => {
   ];
 
   return (
-    <div className="w-full flex flex-row-reverse gap-8  justify-center  bg-transparent mt-10">
+    <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-10 bg-transparent">
       {pricingCardList.map((option, index) => (
-        <PricingOptions
-          key={index}
-          title={option.title}
-          description_1={option.description_1}
-          price={option.price}
-          duration={option.duration}
-          description_2={option.description_2}
-          options={option.options}
-        />
+        <div key={index} className="w-full">
+          <PricingOptions
+            title={option.title}
+            description_1={option.description_1}
+            price={option.price}
+            duration={option.duration}
+            description_2={option.description_2}
+            options={option.options}
+          />
+        </div>
       ))}
     </div>
   );

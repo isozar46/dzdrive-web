@@ -36,7 +36,7 @@ const CardGrid = () => {
     },
   ];
   return (
-    <div className="w-full grid grid-cols-3 grid-rows-2 gap-4 my-5 bg-transparent">
+    <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 md:grid-rows-2 gap-4 my-5 bg-transparent">
       {cardList.map((card, index) => (
         <Card
           title={card.title}

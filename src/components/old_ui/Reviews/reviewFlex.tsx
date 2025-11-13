@@ -25,7 +25,7 @@ const ReviewFlex = () => {
   ];
 
   return (
-    <div className="w-full flex flex-row-reverse gap-8 bg-transparent mt-10">
+    <div className="w-full flex flex-col-reverse md:flex-row-reverse gap-6 md:gap-8 bg-transparent mt-10">
       {reviews.map((review, index) => (
         <ReviewCard
           key={index} // Unique key for React list

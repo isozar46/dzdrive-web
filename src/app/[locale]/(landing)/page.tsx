@@ -25,7 +25,7 @@ const LandingPage = ({
 
   return (
     <div className="flex items-center justify-center bg-bg-body">
-      <div className="w-[75%] sm:max-xl:w-full sm:max-xl:px-4 flex flex-col items-center bg-transparent">
+      <div className="w-[75%] max-w-[1200px] sm:w-full sm:px-4 flex flex-col items-center bg-transparent">
         {/* top-nav */}
         <Navbar />
         {/* laptop section */}
